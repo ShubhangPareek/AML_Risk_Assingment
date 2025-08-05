@@ -1,0 +1,4 @@
+Sl. No,Transaction Desc,High Risk Database Name,High Risk Database Type,Match Type,AI Output,AI Reason
+1,Payment to APPLE INC,APPLE INC,Entity,TRUE,,
+2,Invoice payment to MICROSOFT,MICROSOFT,Entity,TRUE,,
+3,Purchase from PROCTER & G,PROCTER & G,Entity,TRUE,,

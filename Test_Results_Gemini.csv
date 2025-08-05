@@ -1,0 +1,26 @@
+SI. No,Transaction Data,High Risk Database Entry,High Risk Database Entry Type,Match Type,Match,Reason
+1,Payment to apple inc,APPLE INC,Entity,TRUE,True Match,Entity names match after normalization and legal suffix removal.
+2,Invoice payment to Microsoft Corp,MICROSOFT CORPORATION,Entity,TRUE,True Match,Entity names match after normalization and legal suffix removal.
+3,Purchase from Procter and Gamble,PROCTER & GAMBLE,Entity,TRUE,True Match,Entity names match after normalization and legal suffix removal.
+4,Payment to Tesla Motors LLC,TESLA INC,Entity,FALSE,False Match,Entity names do not have an exact match after normalization.
+5,Payment to SOLA RIS COMMODITIES DMCC,SOLARIS ENERGY,Entity,FALSE,False Match,Entity names do not have an exact match after normalization.
+6,Order payment to Amazon UK,AMAZON,Entity,TRUE,True Match,Entity names match after normalization and legal suffix removal.
+7,Transfer to PayPal Holdings Inc,PAYPAL PRIVATE LIMITED,Entity,FALSE,True Match,Entity names match after normalization and legal suffix removal.
+8,Loan payment to Axis,AXIS BANK,Entity,TRUE,True Match,Entity names match after normalization and legal suffix removal.
+9,Purchase of gold jewelry,GOLD INVESTMENTS LLC,Entity,FALSE,False Match,Entity names do not have an exact match after normalization.
+10,March salary payment,MARCH ENTERPRISES,Entity,FALSE,False Match,Entity names do not have an exact match after normalization.
+11,Send money to Yusuf Hassan,HASSAN YUSUF,Person,TRUE,True Match,"Full name parts match exactly after normalization, ignoring order."
+12,Payment to Muhammad Ali Hassan,MOHAMMAD ALI HASSAN,Person,TRUE,True Match,"Full name match after normalization and transliteration, ignoring order."
+13,Transfer to Rahman Abdul,ABDUL RAHMAN BIN HASSAN,Person,TRUE,False Match,"Person names do not have a full match, even with transliteration."
+14,Salary to Ming Hao Li,LI MING HAO,Person,TRUE,True Match,"Full name parts match exactly after normalization, ignoring order."
+15,Bonus payment to Jonathan,JONATHAN FOONG,Person,FALSE,False Match,"Person names do not have a full match, even with transliteration."
+16,Transfer to Rahim Ahmad,RAHEEM AHMAD,Person,TRUE,True Match,"Full name parts match exactly after normalization, ignoring order."
+17,Send money to December for birthday,DECEMBER INC,Entity,FALSE,False Match,Entity names do not have an exact match after normalization.
+18,Payment to Smith Industries LLC,JOHN SMITH,Person,FALSE,False Match,"Person names do not have a full match, even with transliteration."
+19,Wire transfer to Wells Fargo Bank,WELLS FARGO & COMPANY,Entity,TRUE,True Match,Entity names match after normalization and legal suffix removal.
+20,Payment for coca cola drinks,THE COCA-COLA COMPANY,Entity,FALSE,False Match,Entity names do not have an exact match after normalization.
+21,Money transfer to Ibn Abdullah,ABDULLAH IBN OMAR,Person,TRUE,False Match,"Person names do not have a full match, even with transliteration."
+22,Service payment to JP Morgan,JPMORGAN CHASE & CO,Entity,TRUE,True Match,Entity names match after normalization and legal suffix removal.
+23,Gift to Mary for Christmas,MARY ELIZABETH WATSON,Person,FALSE,False Match,"Person names do not have a full match, even with transliteration."
+24,January rent payment,JANUARY HOLDINGS LTD,Entity,FALSE,False Match,Entity names do not have an exact match after normalization.
+25,Remittance to Zhang Wei,WEI ZHANG,Person,TRUE,True Match,"Full name parts match exactly after normalization, ignoring order."

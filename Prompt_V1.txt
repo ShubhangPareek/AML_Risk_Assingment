@@ -1,0 +1,3 @@
+Transaction Party: "Payment to APPLE INC"
+High Risk Database Entry: "APPLE INC"
+Record Type: Entity

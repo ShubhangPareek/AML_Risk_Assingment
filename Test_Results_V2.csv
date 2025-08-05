@@ -1,0 +1,26 @@
+SI. No,Transaction Data,High Risk Database Entry,High Risk Database Entry Type,Match Type,AI Output,AI Reason,AI Output V2,AI Reason V2
+1,Payment to apple inc,APPLE INC,Entity,True,True Match,One name contains the other after normalization and record type matches.,False Match,Names are similar but not identical; possible different entities.
+2,Invoice payment to Microsoft Corp,MICROSOFT CORPORATION,Entity,True,True Match,One name contains the other after normalization and record type matches.,False Match,Names are similar but not identical; possible different entities.
+3,Purchase from Procter and Gamble,PROCTER & GAMBLE,Entity,True,False Match,Names differ significantly after normalization.,False Match,Names are similar but not identical; possible different entities.
+4,Payment to Tesla Motors LLC,TESLA INC,Entity,False,True Match,One name contains the other after normalization and record type matches.,False Match,Names are similar but not identical; possible different entities.
+5,Payment to SOLA RIS COMMODITIES DMCC,SOLARIS ENERGY,Entity,False,False Match,Names differ significantly after normalization.,False Match,Entity names differ significantly.
+6,Order payment to Amazon UK,AMAZON,Entity,True,True Match,One name contains the other after normalization and record type matches.,False Match,Names are similar but not identical; possible different entities.
+7,Transfer to PayPal Holdings Inc,PAYPAL PRIVATE LIMITED,Entity,False,True Match,One name contains the other after normalization and record type matches.,False Match,Names are similar but not identical; possible different entities.
+8,Loan payment to Axis,AXIS BANK,Entity,True,True Match,One name contains the other after normalization and record type matches.,False Match,Names are similar but not identical; possible different entities.
+9,Purchase of gold jewelry,GOLD INVESTMENTS LLC,Entity,False,False Match,Names differ significantly after normalization.,False Match,Entity names differ significantly.
+10,March salary payment,MARCH ENTERPRISES,Entity,False,False Match,Names differ significantly after normalization.,False Match,Entity names differ significantly.
+11,Send money to Yusuf Hassan,HASSAN YUSUF,Person,True,False Match,Names differ significantly after normalization.,False Match,Person names differ significantly.
+12,Payment to Muhammad Ali Hassan,MOHAMMAD ALI HASSAN,Person,True,False Match,Names differ significantly after normalization.,False Match,Person names differ significantly.
+13,Transfer to Rahman Abdul,ABDUL RAHMAN BIN HASSAN,Person,True,False Match,Names differ significantly after normalization.,False Match,Person names differ significantly.
+14,Salary to Ming Hao Li,LI MING HAO,Person,True,False Match,Names differ significantly after normalization.,False Match,Person names differ significantly.
+15,Bonus payment to Jonathan,JONATHAN FOONG,Person,False,False Match,Names differ significantly after normalization.,False Match,Person names differ significantly.
+16,Transfer to Rahim Ahmad,RAHEEM AHMAD,Person,True,False Match,Names differ significantly after normalization.,False Match,Person names differ significantly.
+17,Send money to December for birthday,DECEMBER INC,Entity,False,True Match,One name contains the other after normalization and record type matches.,False Match,Names are similar but not identical; possible different entities.
+18,Payment to Smith Industries LLC,JOHN SMITH,Person,False,False Match,Names differ significantly after normalization.,False Match,Person names differ significantly.
+19,Wire transfer to Wells Fargo Bank,WELLS FARGO & COMPANY,Entity,True,True Match,One name contains the other after normalization and record type matches.,False Match,Entity names differ significantly.
+20,Payment for coca cola drinks,THE COCA-COLA COMPANY,Entity,False,False Match,Names differ significantly after normalization.,False Match,Entity names differ significantly.
+21,Money transfer to Ibn Abdullah,ABDULLAH IBN OMAR,Person,True,False Match,Names differ significantly after normalization.,False Match,Person names differ significantly.
+22,Service payment to JP Morgan,JPMORGAN CHASE & CO,Entity,True,False Match,Names differ significantly after normalization.,False Match,Entity names differ significantly.
+23,Gift to Mary for Christmas,MARY ELIZABETH WATSON,Person,False,False Match,Names differ significantly after normalization.,False Match,Person names differ significantly.
+24,January rent payment,JANUARY HOLDINGS LTD,Entity,False,True Match,One name contains the other after normalization and record type matches.,False Match,Names are similar but not identical; possible different entities.
+25,Remittance to Zhang Wei,WEI ZHANG,Person,True,False Match,Names differ significantly after normalization.,False Match,Person names differ significantly.

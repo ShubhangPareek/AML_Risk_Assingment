@@ -1,0 +1,26 @@
+SI. No,Transaction Data,High Risk Database Entry,High Risk Database Entry Type,Match Type
+1,Payment to apple inc,APPLE INC,Entity,TRUE
+2,Invoice payment to Microsoft Corp,MICROSOFT CORPORATION,Entity,TRUE
+3,Purchase from Procter and Gamble,PROCTER & GAMBLE,Entity,TRUE
+4,Payment to Tesla Motors LLC,TESLA INC,Entity,FALSE
+5,Payment to SOLA RIS COMMODITIES DMCC,SOLARIS ENERGY,Entity,FALSE
+6,Order payment to Amazon UK,AMAZON,Entity,TRUE
+7,Transfer to PayPal Holdings Inc,PAYPAL PRIVATE LIMITED,Entity,FALSE
+8,Loan payment to Axis,AXIS BANK,Entity,TRUE
+9,Purchase of gold jewelry,GOLD INVESTMENTS LLC,Entity,FALSE
+10,March salary payment,MARCH ENTERPRISES,Entity,FALSE
+11,Send money to Yusuf Hassan,HASSAN YUSUF,Person,TRUE
+12,Payment to Muhammad Ali Hassan,MOHAMMAD ALI HASSAN,Person,TRUE
+13,Transfer to Rahman Abdul,ABDUL RAHMAN BIN HASSAN,Person,TRUE
+14,Salary to Ming Hao Li,LI MING HAO,Person,TRUE
+15,Bonus payment to Jonathan,JONATHAN FOONG,Person,FALSE
+16,Transfer to Rahim Ahmad,RAHEEM AHMAD,Person,TRUE
+17,Send money to December for birthday,DECEMBER INC,Entity,FALSE
+18,Payment to Smith Industries LLC,JOHN SMITH,Person,FALSE
+19,Wire transfer to Wells Fargo Bank,WELLS FARGO & COMPANY,Entity,TRUE
+20,Payment for coca cola drinks,THE COCA-COLA COMPANY,Entity,FALSE
+21,Money transfer to Ibn Abdullah,ABDULLAH IBN OMAR,Person,TRUE
+22,Service payment to JP Morgan,JPMORGAN CHASE & CO,Entity,TRUE
+23,Gift to Mary for Christmas,MARY ELIZABETH WATSON,Person,FALSE
+24,January rent payment,JANUARY HOLDINGS LTD,Entity,FALSE
+25,Remittance to Zhang Wei,WEI ZHANG,Person,TRUE

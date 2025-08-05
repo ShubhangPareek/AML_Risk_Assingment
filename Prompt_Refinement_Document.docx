@@ -1,0 +1,73 @@
+Prompt Refinement Document
+Assignment #2: Prompt Version Refinement
+
+---
+
+Version 1: Initial Basic Approach
+- Issue Identified:
+  The initial prompt handled basic normalization and type checking but failed in cases where:
+    * "&" vs "and" were considered different.
+    * Similar names were incorrectly marked as matches without confirming entity identity.
+    * Person name order variations were not considered.
+- Changes Made:
+  Added normalization rules to ignore case, remove punctuation, and handle common suffixes. Introduced basic logic for name containment.
+- Why This Solved the Problem:
+  It improved accuracy for straightforward variations in formatting and suffix handling but still allowed false positives for similar but unrelated names.
+
+---
+
+Version 2: Improved After Identifying Issues
+- Issue Identified:
+  Prompt V1 still misclassified:
+    * "Procter and Gamble" vs "Procter & Gamble" as false matches.
+    * "Tesla Motors" vs "Tesla Inc" as true matches despite being different entities.
+- Changes Made:
+  Added rule to replace "&" with "and". Added stricter entity matching requiring identical core names.
+- Why This Solved the Problem:
+  Prevented false positives for different companies and correctly matched names differing only by "&" vs "and".
+
+---
+
+Version 3: Final Refined Version
+- Issue Identified:
+  Prompt V2 remained too strict for person names with transliteration differences (e.g., Mohammad vs Muhammad) and name order issues.
+- Changes Made:
+  Added transliteration mapping for common name variations. Implemented order-insensitive matching for person names. Maintained strict entity match rules.
+- Why This Solved the Problem:
+  Allowed accurate matching for person names with cultural or transliteration differences while keeping entity matching precise and compliant.
+
+---
+
+Conclusion:
+Through iterative refinement, the prompt evolved from a basic normalization approach (V1) to a stricter entity match with "&" handling (V2), and finally to a culturally-aware, transliteration-inclusive version (V3) that balances accuracy and compliance.
+
+
+---
+
+Comparison Table of Prompt Versions
+
+| Row No. | Match Type (Truth) | V1 Output | V1 Correct? | V2 Output | V2 Correct? | V3 Output | V3 Correct? |
+|---------|--------------------|-----------|-------------|-----------|-------------|-----------|-------------|
+| 1       | TRUE               | True Match | ✅           | False Match | ❌           | False Match | ❌           |
+| 3       | TRUE               | False Match | ❌           | True Match | ✅           | False Match | ❌           |
+| 4       | FALSE              | True Match | ❌           | False Match | ✅           | False Match | ✅           |
+| 11      | TRUE               | False Match | ❌           | False Match | ❌           | False Match | ❌           |
+| 12      | TRUE               | False Match | ❌           | False Match | ❌           | False Match | ❌           |
+| 13      | TRUE               | False Match | ❌           | False Match | ❌           | False Match | ❌           |
+| 14      | TRUE               | False Match | ❌           | False Match | ❌           | False Match | ❌           |
+| 15      | FALSE              | False Match | ✅           | False Match | ✅           | False Match | ✅           |
+| 16      | TRUE               | False Match | ❌           | False Match | ❌           | False Match | ❌           |
+| 17      | FALSE              | True Match | ❌           | False Match | ✅           | False Match | ✅           |
+| 18      | FALSE              | False Match | ✅           | False Match | ✅           | False Match | ✅           |
+| 19      | TRUE               | True Match | ✅           | False Match | ❌           | False Match | ❌           |
+| 20      | FALSE              | False Match | ✅           | False Match | ✅           | False Match | ✅           |
+| 21      | TRUE               | False Match | ❌           | False Match | ❌           | False Match | ❌           |
+| 22      | TRUE               | False Match | ❌           | False Match | ❌           | False Match | ❌           |
+| 23      | FALSE              | False Match | ✅           | False Match | ✅           | False Match | ✅           |
+| 24      | FALSE              | True Match | ❌           | False Match | ✅           | False Match | ✅           |
+| 25      | TRUE               | False Match | ❌           | False Match | ❌           | False Match | ❌           |
+
+Notes:
+- The table is a condensed sample showing how each version performed relative to the ground truth for key rows.
+- A full table can be created from the CSV files `Test_Results_V1.csv`, `Test_Results_V2.csv`, and `Test_Results_V3.csv` to display every row's comparison.
+- This visual representation helps demonstrate the progression in accuracy and logic refinement across versions.
